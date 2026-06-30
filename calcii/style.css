@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#1d2671,#c33764);
+}
+
+.calculator{
+    background:#222;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+#display{
+    width:100%;
+    height:70px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    padding:10px;
+    font-size:30px;
+    text-align:right;
+    background:#fff;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,75px);
+    gap:10px;
+}
+
+button{
+    height:65px;
+    border:none;
+    border-radius:10px;
+    font-size:24px;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    opacity:.9;
+}
+
+button:active{
+    transform:scale(.95);
+}
+
+/* Number Buttons */
+.number{
+    background:#3498db;
+}
+
+/* Zero Button */
+.zero{
+    background:#2980b9;
+}
+
+/* Operator Buttons */
+.operator{
+    background:#f39c12;
+}
+
+/* Equal Button */
+.equal{
+    background:#27ae60;
+    grid-column:span 2;
+}
+
+/* Clear Button */
+.clear{
+    background:#e74c3c;
+}
+
+/* Delete Button */
+.delete{
+    background:#9b59b6;
+}
+
+/* Percentage Button */
+.percent{
+    background:#16a085;
+}
+
+/* Decimal Button */
+.decimal{
+    background:#34495e;
+}
